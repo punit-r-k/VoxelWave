@@ -1,0 +1,24 @@
+run_id,backend,size,steps,threads_requested,status,reason
+20261205T062459.986607Z-01,serial,256,1000,,ok,
+20261205T062459.986607Z-02,openmp,256,1000,4,ok,
+20261205T062459.986607Z-03,cuda,256,1000,,blocked,CUDA backend unavailable: CUDA driver version is insufficient for CUDA runtime version
+20261205T062459.986607Z-04,serial,512,1000,,ok,
+20261205T062459.986607Z-05,openmp,512,1000,4,ok,
+20261205T062459.986607Z-06,cuda,512,1000,,blocked,CUDA backend unavailable: CUDA driver version is insufficient for CUDA runtime version
+20261205T062459.986607Z-07,serial,1024,1000,,ok,
+20261205T062459.986607Z-08,openmp,1024,1000,4,ok,
+20261205T062459.986607Z-09,cuda,1024,1000,,blocked,CUDA backend unavailable: CUDA driver version is insufficient for CUDA runtime version
+20261205T062459.986607Z-10,serial,2048,1000,,ok,
+20261205T062459.986607Z-11,openmp,2048,1000,4,ok,
+20261205T062459.986607Z-12,cuda,2048,1000,,blocked,CUDA backend unavailable: CUDA driver version is insufficient for CUDA runtime version
+20261205T062459.986607Z-13,serial,4096,1000,,ok,
+20261205T062459.986607Z-14,openmp,4096,1000,4,ok,
+20261205T062459.986607Z-15,cuda,4096,1000,,blocked,CUDA backend unavailable: CUDA driver version is insufficient for CUDA runtime version
+20261205T062459.986607Z-16,openmp,1024,1000,1,ok,
+20261205T062459.986607Z-17,openmp,1024,1000,2,ok,
+20261205T062459.986607Z-18,openmp,1024,1000,8,ok,
+20261205T062459.986607Z-19,openmp,1024,1000,16,ok,
+20261205T062459.986607Z-20,openmp,2048,1000,1,ok,
+20261205T062459.986607Z-21,openmp,2048,1000,2,ok,
+20261205T062459.986607Z-22,openmp,2048,1000,8,ok,
+20261205T062459.986607Z-23,openmp,2048,1000,16,ok,

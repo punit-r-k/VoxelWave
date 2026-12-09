@@ -1,0 +1,22 @@
+[  5%] Building CXX object CMakeFiles/voxelwave_core.dir/src/core/Version.cpp.o
+[ 11%] Building CXX object CMakeFiles/voxelwave_core.dir/src/core/SimulationConfig.cpp.o
+[ 16%] Building CXX object CMakeFiles/voxelwave_core.dir/src/core/Scene.cpp.o
+[ 22%] Building CXX object CMakeFiles/voxelwave_core.dir/src/core/WaveSource.cpp.o
+[ 27%] Building CXX object CMakeFiles/voxelwave_core.dir/src/io/FieldImage.cpp.o
+[ 33%] Building CXX object CMakeFiles/voxelwave_core.dir/src/io/CsvWriter.cpp.o
+[ 38%] Building CXX object CMakeFiles/voxelwave_core.dir/src/io/SceneLoader.cpp.o
+[ 44%] Building CXX object CMakeFiles/voxelwave_core.dir/src/simulation/BackendFactory.cpp.o
+[ 50%] Building CXX object CMakeFiles/voxelwave_core.dir/src/simulation/SerialBackend.cpp.o
+[ 55%] Building CXX object CMakeFiles/voxelwave_core.dir/src/simulation/Simulation.cpp.o
+[ 61%] Building CUDA object CMakeFiles/voxelwave_core.dir/src/simulation/CudaBackend.cu.o
+[ 66%] Building CXX object CMakeFiles/voxelwave_core.dir/src/simulation/OpenMPBackend.cpp.o
+[ 72%] Linking CXX static library libvoxelwave_core.a
+[ 72%] Built target voxelwave_core
+[ 77%] Building CXX object CMakeFiles/voxelwave_app.dir/src/app/main.cpp.o
+[ 83%] Building CXX object CMakeFiles/voxelwave_app.dir/src/app/AppControls.cpp.o
+[ 88%] Building CXX object CMakeFiles/voxelwave_app.dir/src/app/Renderer.cpp.o
+[ 94%] Building CXX object CMakeFiles/voxelwave_app.dir/src/app/WorldEditor.cpp.o
+[100%] Linking CXX executable voxelwave_app
+[100%] Built target voxelwave_app
+
+Exit code: 0

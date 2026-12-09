@@ -1,0 +1,12 @@
+Tesla T4 capability=7.5 driver=13000 runtime=13000
+65x37 block=16x16 driven=0 relative_l2=0 max_abs=0
+257x259 block=16x16 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+65x37 block=16x16 driven=1 relative_l2=0 max_abs=0
+257x259 block=8x8 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+257x259 block=16x8 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+257x259 block=16x16 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+257x259 block=32x8 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+257x259 block=32x16 driven=0 relative_l2=9.26334e-20 max_abs=4.33681e-19
+PASS
+
+Exit code: 0

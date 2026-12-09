@@ -1,0 +1,10 @@
+name: CPU build
+on: [push, pull_request]
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build/cpu -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build/cpu --parallel
+      - run: ctest --test-dir build/cpu --output-on-failure

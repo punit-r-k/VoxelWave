@@ -1,0 +1,1 @@
+{"blocks":[],"initial":{"amplitude":1.0,"centerX":128.0,"centerY":255.5,"sigmaCells":13.0,"type":"gaussian"},"physics":{"boundary":"fixed_zero","cellSize":0.02,"courant":0.5,"waveSpeed":343.0},"probes":[{"label":"receiver","x":36,"y":32}],"sources":[],"version":1,"world":{"cellsPerBlock":8,"height":64,"width":64}}

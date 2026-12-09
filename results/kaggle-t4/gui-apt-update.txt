@@ -1,0 +1,40 @@
+Ign:1 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Ign:2 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+Ign:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+Ign:4 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+Ign:5 https://cli.github.com/packages stable InRelease
+Ign:6 http://archive.ubuntu.com/ubuntu noble InRelease
+Ign:7 http://security.ubuntu.com/ubuntu noble-security InRelease
+Ign:8 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Ign:9 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Ign:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+Ign:2 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+Ign:5 https://cli.github.com/packages stable InRelease
+Ign:1 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Ign:7 http://security.ubuntu.com/ubuntu noble-security InRelease
+Ign:4 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+Ign:10 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Ign:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+Ign:7 http://security.ubuntu.com/ubuntu noble-security InRelease
+Ign:1 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Ign:5 https://cli.github.com/packages stable InRelease
+Ign:2 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+Ign:8 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Ign:6 http://archive.ubuntu.com/ubuntu noble InRelease
+Err:1 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+  Temporary failure resolving 'cloud.r-project.org'
+Err:2 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+  Temporary failure resolving 'r2u.stat.illinois.edu'
+Err:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+  Temporary failure resolving 'developer.download.nvidia.com'
+Err:5 https://cli.github.com/packages stable InRelease
+  Temporary failure resolving 'cli.github.com'
+Err:7 http://security.ubuntu.com/ubuntu noble-security InRelease
+  Temporary failure resolving 'security.ubuntu.com'
+Ign:4 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+Ign:9 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Ign:10 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Ign:8 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Err:4 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+  Temporary failure resolving 'ppa.launchpadcontent.net'
+Ign:6 http://archive.ubuntu.com/ubuntu noble InRelease

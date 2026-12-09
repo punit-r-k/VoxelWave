@@ -1,0 +1,9 @@
+/build/
+/build-*/
+/out/
+/CMakeUserPresets.json
+__pycache__/
+.pytest_cache/
+*.log
+*.ncu-rep
+*.nsys-rep
